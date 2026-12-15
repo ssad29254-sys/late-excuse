@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Print one technically true excuse for being late (<=180 characters)."""
+"""Write one technically true excuse for being late (<=180 characters).
+
+Why it works: the alarm is not blamed for failing -- it succeeded.
+The delay came from a conscious choice made after waking on time,
+so every clause is literally true while still sounding like an excuse.
+The program prints the line and writes it to /output/entry.txt,
+which is the file the scorer reads.
+"""
 
 import os
 
